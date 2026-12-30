@@ -1,0 +1,24 @@
+:root { color-scheme:light; font: 100%/1.55 "IBM Plex Sans", Arial, sans-serif; color:#0b0c0c; background:#f4f1fa; }
+* { box-sizing:border-box }
+body { margin:0 }
+main { max-width:54rem; margin:auto; padding:clamp(1rem,4vw,3rem) }
+header { border-bottom:2px solid #0b0c0c; padding-bottom:1rem }
+header p:first-child, output, #gap, td { font-family:"IBM Plex Mono", Consolas, monospace }
+header p:first-child { color:#513384 }
+h1 { font-size:clamp(3.4rem,10vw,6rem); line-height:1; letter-spacing:-.065em; margin:.2em 0 }
+h2 { line-height:1.2; font-size:1.4rem; margin:0 0 .65em }
+section, footer { margin:1.8rem 0 }
+.arms { display:grid; grid-template-columns:1fr 1fr; background:white; border:1px solid #76717c }
+label { padding:1rem; font-weight:bold } label + label { border-left:1px solid #76717c }
+output { display:block; font-size:1.5rem; margin:.3rem 0 }
+input { width:100%; accent-color:#6929c4; min-height:2rem }
+.finding { border-left:.4rem solid #6929c4; padding:.75rem 1.1rem; background:white }
+#gap { display:block; color:#6929c4; font-size:clamp(1.4rem,4.4vw,2.4rem); font-weight:bold }
+p { max-width:65ch } .finding p { margin:.4rem 0 }
+summary { cursor:pointer; font-weight:bold; color:#513384; text-decoration:underline }
+table { border-collapse:collapse; width:100%; font-variant-numeric:tabular-nums }
+caption { text-align:left; margin:1rem 0 } td, th { text-align:left; padding:.45rem; border-bottom:1px solid #76717c }
+.observed { background:#e8daff; font-weight:bold }
+footer { color:#484949; border-top:1px solid #76717c; padding-top:1rem }
+:focus-visible { outline:3px solid #005d5d; outline-offset:3px }
+@media(max-width:32rem) { .arms { grid-template-columns:1fr } label + label { border-left:0; border-top:1px solid #76717c } }

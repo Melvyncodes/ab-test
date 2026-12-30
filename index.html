@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Split Table · A/B experiment</title><link rel="stylesheet" href="./style.css">
+</head><body><main>
+<header><p>Experiment notebook / A/B test</p><h1>Split Table</h1>
+<p>Sixteen fictional visitors try one of two booking forms. How much can eight visitors per version tell us?</p></header>
+<section aria-labelledby="counts"><h2 id="counts">Set completed bookings</h2>
+<div class="arms">
+<label for="a">A · Original form <output id="read-a" for="a"></output><input type="range" id="a" min="0" max="8" step="1" value="2"></label>
+<label for="b">B · Short form <output id="read-b" for="b"></output><input type="range" id="b" min="0" max="8" step="1" value="6"></label>
+</div></section>
+<section class="finding" aria-labelledby="difference"><h2 id="difference">Booking rate difference</h2><strong id="gap"></strong>
+<p id="rates"></p></section>
+<section aria-labelledby="chance"><h2 id="chance">Could chance produce this split?</h2>
+<p>Assume the form has no effect and each visitor was randomly assigned, with eight in each group. Keep the total bookings fixed and count every way to place them among the visitors.</p>
+<p id="evidence" role="status"></p>
+<details><summary>Inspect all possible splits</summary>
+<table><caption>Splits as likely as the observed one, or less likely, count toward the two-sided p-value.</caption>
+<thead><tr><th scope="col">A booked</th><th scope="col">B booked</th><th scope="col">Ways</th><th scope="col">Counted?</th></tr></thead><tbody id="splits"></tbody></table></details>
+</section><footer>Teaching example with editable counts. Reload to restore the original scenario.</footer>
+</main><script type="module" src="./app.mjs"></script></body></html>
